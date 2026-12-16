@@ -347,7 +347,7 @@ Budget Committee, College of Humanities, Arts, Behavioral & Social Sciences (202
 
 Student Academic Success Task Force (2020–2021)
 
-Faculty Mentoring Program (2019–present)
+Faculty Mentoring Program (2019–2022)
 
 ### Historical Profession
 
@@ -371,7 +371,7 @@ Graduate History Association Conference, Washington University in St. Louis (co-
 
 ## Manuscript Reviews
 
-### Journal Article Manuscripts
+### Journal Articles
 
 American Religion
 
