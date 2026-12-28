@@ -69,6 +69,8 @@ B.A., Theology
 
 ### Book Reviews
 
+Samira K. Mehta, [*God Bless the Pill: The Surprising History of Contraception and Sexuality in American Religion*](https://muse.jhu.edu/pub/3/article/1011109) (University of North Carolina Press, 2026) in *American Religion* 8, no. 1 (Fall 2026): 1731–1753.
+
 Joseph Plaster, [*Kids on the Street: Queer Kinship and Religion in San Francisco's Tenderloin*](https://read.dukeupress.edu/qtr/article/3/1/41/410601) (Duke University Press, 2023) in *QTR: A Journal of Trans and Queer Studies in Religion* 3, no. 1 (2026): 41–43.
 
 Rodney Hessinger, [*Smitten: Sex, Gender, and the Contest for Souls in the Second Great Awakening*](https://doi.org/10.1080/03612759.2023.2237254) (Cornell University Press, 2022) in *History: Reviews of New Books* 51, no. 4 (2023): 125–126.
